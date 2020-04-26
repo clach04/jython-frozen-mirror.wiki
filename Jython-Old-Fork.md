@@ -1,4 +1,4 @@
-# Jython Old Fork
+NOTE incomplete import of https://bitbucket.org/clach04/jython/
 
 Unsupported (friendly) fork of [Jython ](http://jython.org) 2.2 code, to modernize it so it runs under Windows 7 and includes a few 2.3/2.4 standard modules to aid in backporting scripts to run under 2.2.
 
